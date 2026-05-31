@@ -1,6 +1,8 @@
 # Adam Herston
 
-Python automation developer focused on operational workflows, reporting automation, API integrations, and AI-assisted internal tools.
+Hey there!
+
+I am a Python automation developer focused on operational workflows, reporting automation, API integrations, and AI-assisted internal tools.
 
 My background is in high-reliability power system operations, emergency procedure documentation, and operational process improvement. I build practical Python tools that reduce manual review work, compare data across systems, generate exception reports, and support human-in-the-loop decision-making.
 
